@@ -57,6 +57,8 @@ DApp Structure
     |___ blockchain.yml #environments configuration
     |___ contracts.yml  #contracts configuration
     |___ server.yml     #server configuration
+  spec/
+    |___ contracts/ #contracts tests
 ```
 
 Solidity files in the contracts directory will automatically be deployed with embark run. Changes in any files will automatically be reflected in app, changes to contracts will result in a redeployment and update of their JS Bindings
