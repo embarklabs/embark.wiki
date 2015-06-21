@@ -18,7 +18,7 @@ options:
 * account:
   * address: \<0xaddress\> # account address to unlock
   * init: \<true|false\> # if true it will attempt to create and use a new account
-  * password: <\file_path\> # path to a file containing the password required to unlock an account
+  * password: \<file_path\> # path to a file containing the password required to unlock an account
 ### config/contracts.yml
 
 Allows you define gas costs and constructor arguments for each contract, and per environment. When a contract has no gas costs defined here, it will use the defaults set at ```config/blockchain.yml```
