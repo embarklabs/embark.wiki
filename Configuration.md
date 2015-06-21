@@ -10,15 +10,15 @@ options:
 * minerthreads: \<number\> # Number of miner threads
 * datadir: \<dir|default\> # Data directory to be used
 * network_id: \<number\> # 0 for the testnet, 'random' or any other number for dev purposes
-* port:
-* console: 
-* mine_when_needed:
-* gas_limit:
-* gas_price: 
+* port: \<number\> # port to be used by the client
+* console: \<true|false\> # when true it should enable the console
+* mine_when_needed: \<true|false\> # when true it will mine only when there are pending transactions
+* gas_limit: \<number\> # default gas value to use to deploy contracts
+* gas_price: \<number\> # default gas price to use to deploy contracts 
 * account:
-  * address:
-  * init:
-  * password: 
+  * address: \<0xaddress\> # account address to unlock
+  * init: \<true|false\> # if true it will attempt to create and use a new account
+  * password: <\file_path\> # path to a file containing the password required to unlock an account
 ### config/contracts.yml
 
 Allows you define gas costs and constructor arguments for each contract, and per environment. When a contract has no gas costs defined here, it will use the defaults set at ```config/blockchain.yml```
