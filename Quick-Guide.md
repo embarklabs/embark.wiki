@@ -96,6 +96,19 @@ SimpleStorage.set(100);
 SimpleStorage.get();
 ```
 
+You can specify for each contract and environment its gas costs and arguments:
+
+```Yaml
+# config/contracts.yml
+  development:
+    SimpleStorage:
+      gas_limit: 500000
+      gas_price: 10000000000000
+      args:
+        - 100
+  ...
+```
+
 Tests
 ======
 
