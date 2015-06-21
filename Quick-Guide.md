@@ -96,6 +96,32 @@ SimpleStorage.set(100);
 SimpleStorage.get();
 ```
 
+Tests
+======
+
+```Javascript
+# spec/contracts/simple_storage_spec.js
+EmbarkSpec = require('embark-framework').Tests;
+
+describe("SimpleStorage", function() {
+  beforeAll(function() {
+    // equivalent to initializing SimpleStorage with param 150
+    SimpleStorage = EmbarkSpec.request("SimpleStorage", [150]);
+  });
+
+  it("should set constructor value", function() {
+    expect(SimpleStorage.storedData()).toEqual('150');
+  });
+
+  it("set storage value", function() {
+    SimpleStorage.set(100);
+    expect(SimpleStorage.get()).toEqual('100');
+  });
+
+})
+
+```
+
 Working with different chains
 ======
 You can specify which environment to deploy to
