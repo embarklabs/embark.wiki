@@ -1,9 +1,19 @@
-Tests
-======
-
 You can run specs with ```embark spec```, it will run any files ending *_spec.js under ```spec/```.
 
-Embark includes a testing lib to fastly run & test your contracts in a EVM. 
+Embark includes a testing lib to fastly run & test your contracts in a EVM.
+To require Embark's Testing Module do:
+
+```EmbarkSpec = require('embark-framework').Tests```
+
+Afterwards you can initialize a contract and pass arguments to its contractor:
+
+```SimpleStorage = EmbarkSpec.request("SimpleStorage", [150]);```
+
+You can then interact with the contract normally. e.g ```SimpleStorage.set(100)```
+
+An caveat at the moment is that the return values are represented as strings. So ```SimpleStorage.get()``` will return ```"100"```
+
+e.g
 
 ```Javascript
 # spec/contracts/simple_storage_spec.js
@@ -25,7 +35,7 @@ describe("SimpleStorage", function() {
   });
 
 })
+```
 
 Embark uses [Jasmine](https://jasmine.github.io/2.3/introduction.html) by default, but you can use any testing framework you want.
 
-```
