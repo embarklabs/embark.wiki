@@ -25,4 +25,41 @@ for e.g if the address is 0x12345, then:
       address: 0x12345
 ```
 
-The key things are that the ```networkid``` be 0 and the ```address``` is set
+The key things are that the ```networkid``` be 0 (which is the identifier of the testnet) and the ```address``` is set.
+
+Embark will ask you for your password, If you don't want to input the password everytime. You can add it to a file for e.g ```config/staging_password``` and then add this to environment configuration:
+
+```Yaml
+# config/blockchain.yml
+  ...
+  staging:
+    rpc_host: localhost
+    rpc_port: 8101
+    rpc_whitelist: "*"
+    datadir: default
+    network_id: 0
+    console: true
+    account:
+      init: false
+      address: 0x12345
+      password: config/staging_password
+```
+
+Afterwards wherever you specify the ```staging``` environment in your embark commands, it will use the testnet. e.g
+
+Usual deployment:
+
+```embark blockchain staging```
+```embark run staging```
+
+Deploy only contracts:
+
+```embark deploy staging```
+
+Build and Deploy app:
+
+```embark build staging```
+
+Release to IPFS:
+
+```embark ipfs staging```
