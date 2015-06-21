@@ -6,7 +6,8 @@ Embark is a framework that allows you to easily develop and deploy DApps. Embark
 
 Installation
 ======
-Requirements: geth (0.9.25), solc (0.9.23), node (0.12.2) and npm
+Requirements: geth (0.9.29), solc (0.9.23), node (0.12.2) and npm
+For specs: pyethereum, ethertdd.py
 
 ```Bash
 $ npm install -g embark-framework grunt-cli
