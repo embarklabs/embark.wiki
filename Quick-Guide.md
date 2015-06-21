@@ -155,10 +155,10 @@ describe("SimpleStorage", function() {
   });
 
 })
+```
 
 Embark uses [Jasmine](https://jasmine.github.io/2.3/introduction.html) by default, but you can use any testing framework you want.
 
-```
 
 Working with different chains
 ======
