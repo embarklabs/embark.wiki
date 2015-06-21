@@ -28,6 +28,6 @@
 
 ### Languages & APIs
 
-[Solidity]()
+[Solidity](Solidity)
 
 [Web3]()
