@@ -1,6 +1,6 @@
-At the moment there is no direct integration with meteor, although this is in the roadmap and should be possible in future versions.
+At the moment there is no direct integration with meteor, although this is in the roadmap and should be possible in future versions (stay tuned!).
 
-However, in the meanwhile as a workaround you can do:
+That said, in the meanwhile as a workaround you can do:
 
 ```embark build```
 
