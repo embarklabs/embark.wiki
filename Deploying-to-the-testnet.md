@@ -50,6 +50,7 @@ Afterwards wherever you specify the ```staging``` environment in your embark com
 Usual deployment:
 
 ```embark blockchain staging```
+
 ```embark run staging```
 
 Deploy only contracts:
