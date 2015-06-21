@@ -14,7 +14,7 @@
 
 [Test Driven Development]()
 
-[Configuration]()
+[Configuration](Configuration)
 
 ### Releasing
 
