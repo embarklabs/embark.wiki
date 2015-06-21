@@ -99,6 +99,10 @@ SimpleStorage.get();
 Tests
 ======
 
+You can run specs with ```embark spec```, it will run any files ending *_spec.js under ```spec/```.
+
+Embark includes a testing lib to fastly run & test your contracts in a EVM. 
+
 ```Javascript
 # spec/contracts/simple_storage_spec.js
 EmbarkSpec = require('embark-framework').Tests;
