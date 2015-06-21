@@ -22,7 +22,7 @@
 
 [Web Server]()
 
-[IPFS](Releasing_to_IPFS)
+[IPFS](Releasing-to-IPFS)
 
 [Meteor]()
 
