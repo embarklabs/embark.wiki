@@ -109,6 +109,23 @@ You can specify for each contract and environment its gas costs and arguments:
   ...
 ```
 
+If you are using multiple contracts, you can pass a reference to another contract as an argument as ```$ContractName```, Embark will automatically replace this with the correct address for the contract.
+
+# config/contracts.yml
+  development:
+    SimpleStorage:
+      args:
+        - 100
+        - $MyStorage
+    MyStorage:
+       args:
+         - "initial string"
+    MyMainContract:
+      args:
+        - $SimpleStorage
+  ...
+```
+
 Tests
 ======
 
