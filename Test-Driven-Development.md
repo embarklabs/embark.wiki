@@ -11,7 +11,7 @@ Afterwards you can initialize a contract and pass arguments to its contractor:
 
 Embark will look for the contract at ```app/contracts/*```, compile it and run it in a VM. You can then interact with the contract normally. e.g ```SimpleStorage.set(100)```
 
-An caveat at the moment is that the return values are represented as strings. So ```SimpleStorage.get()``` will return ```"100"```
+A caveat at the moment is that the return values are represented as strings. So ```SimpleStorage.get()``` will return ```"100"```
 
 e.g
 
