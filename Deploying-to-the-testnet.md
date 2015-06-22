@@ -6,7 +6,7 @@ If you dont have an account already, you can create one already with
 
 It will ask you for a password, and will return the account address.
 
-You can then edit ```config/blockchain.yml``` and your address.
+You can then edit ```config/blockchain.yml``` and add your address.
 
 for e.g if the address is 0x12345, then:
 
