@@ -24,7 +24,7 @@
 
 [IPFS](Releasing-to-IPFS)
 
-[Meteor]()
+[Meteor](Releasing-with-Meteor)
 
 ### Languages & APIs
 
