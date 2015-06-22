@@ -164,8 +164,8 @@ Working with different chains
 ======
 You can specify which environment to deploy to
 
-$ embark blockchain staging
-$ embark run staging
+```$ embark blockchain staging```
+```$ embark run staging```
 the environment is a specific blockchain configuration that can be managed at config/blockchain.yml
 
 ```Yaml
