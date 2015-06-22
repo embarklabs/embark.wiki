@@ -27,7 +27,7 @@ for e.g if the address is 0x12345, then:
 
 The key things are that the ```networkid``` be 0 (which is the identifier of the testnet) and the ```address``` is set.
 
-Embark will ask you for your password, If you don't want to input the password everytime. You can add it to a file for e.g ```config/staging_password``` and then add this to environment configuration:
+Embark will ask you for your password, If you don't want to input the password everytime. You can add it to a file for e.g ```config/staging_password``` and then add this to the environment configuration:
 
 ```Yaml
 # config/blockchain.yml
