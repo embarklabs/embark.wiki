@@ -16,6 +16,8 @@
 
 [Configuration](Configuration)
 
+[Integrating Other Frameworks](Integrating-other-Frameworks)
+
 ### Releasing
 
 [Deploying to the testnet](Deploying-to-the-testnet)
@@ -31,5 +33,3 @@
 [Solidity](Solidity)
 
 [Web3](Web3)
-
-[Integrating Other Frameworks](Integrating-other-Frameworks)
