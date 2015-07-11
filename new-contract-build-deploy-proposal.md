@@ -15,6 +15,7 @@ This document describes data models for a proposed build/test/deploy pipeline to
   + `address`: address static contract is deployed to
 
 1) A **Contract Source Tree** is a directory of `.sol` files, possibly with extra files that we ignore.
+
 2) A **Contract Library Source File** is a json (or yaml or cson) file containing an object with the following fields:
 * `source`:  (escaped) string containing a single solidity source file with one or more contracts.
 * `typeInfo`: A map of `TypeInfo`, indexed by `typeName`
@@ -30,7 +31,7 @@ This document describes data models for a proposed build/test/deploy pipeline to
     assertEq val1 val2
     print VARNAME
 
-Hopefully the function of each is self-evident. The point is that it lets us build entire dependent contract DAGs, with intermediate installation transactions, with multiple contracts of the same type.
+Hopefully the function of each is self-evident. The point is that it lets us build entire dependent contract DAGs, with intermediate installation transactions, with multiple contracts of the same type, while testing and logging intermediate results.
 
 ### Further work
 
