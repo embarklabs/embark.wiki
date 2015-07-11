@@ -36,4 +36,5 @@ Hopefully the function of each is self-evident. The point is that it lets us bui
 ### Further work
 
 TODO finish schema definitions and define pipeline steps
+
 Solidity needs a proper namespace solution. https://github.com/ethereum/cpp-ethereum/issues/2448
