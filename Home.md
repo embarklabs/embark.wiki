@@ -7,3 +7,7 @@ See the sidebar for the full documentation. Some Highlights:
 * [Deploying to the testnet](Deploying-to-the-testnet)
 * [Test Driven Development](Test-Driven-Development)
 * [Configuration](Configuration)
+
+
+
+[build/deploy/test system proposal](https://github.com/iurimatias/embark-framework/wiki/new-contract-build-and-deploy-sequence-proposal)
