@@ -1,5 +1,5 @@
 ### Requirements
-* git, python, node (0.12.2), npm, homebrew
+* git, python, node (0.12.2), npm
 
 ### 1. Go-Ethereum
 
