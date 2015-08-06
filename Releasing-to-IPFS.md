@@ -21,7 +21,7 @@ embark ipfs
 
 Embark will inform you in what urls the DApp is available
 
-### Releasing to IPFS a DApp that uses the Tesnet
+### Releasing to IPFS a DApp that uses the Testnet
 
 Once you have the [testnet chain configured](https://github.com/iurimatias/embark-framework/wiki/Deploying-to-the-testnet) in one of your environments (usually ```staging``` in ```config/blockchain.yml```, you can then easily deploy using:
 
