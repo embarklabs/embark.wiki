@@ -7,7 +7,6 @@
 sudo apt-get install software-properties-common
 sudo add-apt-repository -y ppa:ethereum/ethereum-qt
 sudo add-apt-repository -y ppa:ethereum/ethereum
-sudo add-apt-repository -y ppa:ethereum/ethereum-dev
 sudo apt-get update
 sudo apt-get install ethereum
 ```
@@ -17,7 +16,6 @@ sudo apt-get install ethereum
 ```shell
 sudo add-apt-repository ppa:ethereum/ethereum-qt
 sudo add-apt-repository ppa:ethereum/ethereum
-sudo add-apt-repository ppa:ethereum/ethereum-dev
 sudo apt-get update
 sudo apt-get install cpp-ethereum
 ```
