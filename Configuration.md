@@ -37,3 +37,6 @@ To configure the development webserver.
 options:
 * host: ip or hostname (default: localhost)
 * port: port of the server (default: 8000)
+
+### config/password
+You can mention the password to unlock the account here, this file can be referred in your `config/blockchain.yml` under `account> password`.
