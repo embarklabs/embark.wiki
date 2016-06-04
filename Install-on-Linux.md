@@ -1,5 +1,16 @@
 ### Requirements
-* git, node (0.12.2), npm
+* git, node (5.0), npm, g++
+
+```shell
+sudo apt-get install git build-essential g++
+```
+
+NodeJS
+```shell
+sudo apt-get install nodejs npm
+```
+
+If you wish you can use [Node Version Manager](https://github.com/creationix/nvm) instead of basic Apt-Get nodejs
 
 ### 1. Go-Ethereum
 
@@ -18,6 +29,14 @@ npm install -g embark-framework grunt-cli
 ```
 
 See the [Quick Guide](https://github.com/iurimatias/embark-framework/wiki/Quick-Guide)
+
+### 3. Ethersim
+
+```shell
+npm install -g ethersim
+```
+
+[EtherSim github](https://github.com/iurimatias/EtherSim)
 
 ### Original Instructions
 
