@@ -25,15 +25,15 @@ sudo apt-get install ethereum
 ### 2. Embark
 
 ```shell
-npm install -g embark-framework grunt-cli
+npm install -g embark
 ```
 
 See the [Quick Guide](https://github.com/iurimatias/embark-framework/wiki/Quick-Guide)
 
-### 3. Ethersim
+### 3. EthereumJs-TestRPC
 
 ```shell
-npm install -g ethersim
+npm install -g ethereumjs-testrpc
 ```
 
 [EtherSim github](https://github.com/iurimatias/EtherSim)
