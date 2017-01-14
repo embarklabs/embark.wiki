@@ -1,5 +1,5 @@
 ### Requirements
-* git, node (5.0), npm, g++
+* git, node (4, 5, or 6), npm, g++
 
 ```shell
 sudo apt-get install git build-essential g++
