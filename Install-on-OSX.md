@@ -1,5 +1,5 @@
 ### Requirements
-* git, node (0.12.2), npm, homebrew
+* git, node (4, 5, or 6), npm, homebrew
 
 ### 1. Go-Ethereum
 
@@ -11,10 +11,8 @@ brew install ethereum
 ### 2. Embark
 
 ```shell
-npm install -g embark-framework grunt-cli
+npm install -g embark
 ```
-
-See the [Quick Guide](https://github.com/iurimatias/embark-framework/wiki/Quick-Guide)
 
 ### Original Instructions
 
