@@ -43,13 +43,18 @@ npm install -g ethereumjs-testrpc@2.0.9
 * GO-IPFS
 
 [GO-IPFS](https://github.com/ipfs/go-ipfs)
+
 You will need to install GO and build IPFS locally to ensure it's using the latest features
+
+You would want to launch it with: ```ipfs daemon --enable-pubsub-experiment```
 
 -
 
-* JSIPFS - Uses port 5002 by default
+* JSIPFS - _Uses port 5002 by default_
 
 While it's not 100% on parity with GO-IPFS, it seems to work and supports orbit.
+
+To launch you would need to use ```jsipfs``` instead
 
 ```shell
 npm i -g ipfs
