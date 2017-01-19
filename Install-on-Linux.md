@@ -43,7 +43,7 @@ npm install -g ethereumjs-testrpc@2.0.9
 * GO-IPFS
 
 [GO-IPFS](https://github.com/ipfs/go-ipfs)
-You will need to install GO to where it has it's build directory and binaries are PATHed.
+You will need to install GO and build IPFS locally to ensure it's using the latest features
 
 -
 
