@@ -1,14 +1,15 @@
 ### Requirements
-* git, node (4, 5, or 6), npm, g++
+* git, g++
 
 ```shell
 sudo apt-get install git build-essential g++
 ```
 
-NodeJS
+* NodeJS (node(4, 5, or 6), npm)
 ```shell
 sudo apt-get install nodejs npm
 ```
+_Recommended: Node v5_
 
 If you wish you can use [Node Version Manager](https://github.com/creationix/nvm) instead of basic Apt-Get nodejs
 
@@ -17,7 +18,6 @@ If you wish you can use [Node Version Manager](https://github.com/creationix/nvm
 ```shell
 sudo apt-get install software-properties-common
 sudo add-apt-repository -y ppa:ethereum/ethereum
-sudo add-apt-repository -y ppa:ethereum/ethereum-dev
 sudo apt-get update
 sudo apt-get install ethereum
 ```
@@ -31,12 +31,35 @@ npm install -g embark
 See the [Quick Guide](https://github.com/iurimatias/embark-framework/wiki/Quick-Guide)
 
 ### 3. EthereumJs-TestRPC
+_Recommended: @2.0.9_
 
 ```shell
-npm install -g ethereumjs-testrpc
+npm install -g ethereumjs-testrpc@2.0.9
 ```
 
-[EtherSim github](https://github.com/iurimatias/EtherSim)
+[EthereumJs-TestRPC github](https://github.com/ethereumjs/testrpc)
+
+### 4. IPFS
+* GO-IPFS
+
+[GO-IPFS](https://github.com/ipfs/go-ipfs)
+You will need to install GO to where it has it's build directory and binaries are PATHed.
+
+-
+
+* JSIPFS - Uses port 5002 by default
+
+While it's not 100% on parity with GO-IPFS, it seems to work and supports orbit.
+
+```shell
+npm i -g ipfs
+```
+
+### 5. Mocha
+
+```shell
+npm i --save mocha
+```
 
 ### Original Instructions
 
