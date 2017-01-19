@@ -53,12 +53,13 @@ You would want to launch it with: ```ipfs daemon --enable-pubsub-experiment```
 * JSIPFS - _Uses port 5002 by default_
 
 While it's not 100% on parity with GO-IPFS, it seems to work and supports orbit.
-
-To launch you would need to use ```jsipfs``` instead
-
 ```shell
 npm i -g ipfs
 ```
+
+To launch you would need to use ```jsipfs``` instead ```ipfs```
+
+
 
 ### 5. Mocha
 
