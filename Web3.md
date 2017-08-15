@@ -85,7 +85,7 @@ The `web3` object provides all methods.
 ##### Example
 
 ```js
-var web3 = require('web3')
+var web3 = require('web3');
 ```
 
 ***
