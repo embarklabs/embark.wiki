@@ -115,3 +115,5 @@ If you are using multiple contracts, you can pass a reference to another contrac
         - $SimpleStorage
   ...
 ```
+## Submit your Dapp and get early traffic
+To get early traffic to your Dapp, you can submit your Dapp to [Dapp Insight](https://dappinsight.com). This is a most popular Dapp analytics tool which listing all the running Dapps in the world.
