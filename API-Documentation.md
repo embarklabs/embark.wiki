@@ -30,7 +30,7 @@
 * webserver
 
 **Plugins**
-* accounts-manager
+* [accounts-manager](#accounts-manager)
 * basic-pipeline
 * coverage
 * debugger
@@ -68,6 +68,11 @@
 * embarkjs-web3
 * embarkjs-whisper
 
-Cockpit
+**Cockpit**
 * api-client
 * ui
+
+---------
+
+### accounts-manager
+
