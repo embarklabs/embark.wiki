@@ -14,7 +14,7 @@
 * authenticator
 * [blockchain-client](#blockchain-client)
 * [blockchain](#blockchain)
-* communication
+* [communication](#communication)
 * compiler
 * contracts-manager
 * deployment
