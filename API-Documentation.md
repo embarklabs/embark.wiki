@@ -47,6 +47,7 @@
 * profiler
 * rpc-manager
 * scaffolding
+* [scripts-runner](#scripts-runner)
 * snark
 * solc
 * solidity-tests
@@ -522,6 +523,18 @@ module type: plugin component
 * `deployment:deployContracts:beforeAll` - to deploy & configure ENS contracts
 * `deployment:deployContracts:afterAll` - to associate contract addresses to ens domain
 * `deployment:contract:beforeDeploy` - to replace contract arguments if they have ens domains with the associated adddress
+
+### scripts-runner
+
+Plugins to execute (migration) scripts inside Embark projects.
+
+#### Requests
+
+**name**: `scripts-runner:execute`
+**description**: Takes a path to a file or directory and tries to run the script(s) that the path is pointing to. If a path to a directory is given, all files inside of that directory are considered script files.
+**params**:
+* `target: string` - Path to script file or directory containing scripts.
+* `forceTacking: boolean` - Flag to enforce tracking of scripts to be executed. By default, scripts-runner only track scripts that live inside a configured migrations directory.
 
 ### graph
 
