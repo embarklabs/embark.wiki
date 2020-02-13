@@ -17,7 +17,7 @@
 * [communication](#communication)
 * compiler
 * contracts-manager
-* deployment
+* [deployment](#deployment)
 * embarkjs
 * [library-manager](#library-manager)
 * namesystem
