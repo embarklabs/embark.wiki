@@ -16,7 +16,7 @@
 * [blockchain](#blockchain)
 * [communication](#communication)
 * compiler
-* [contracts-manager](#contracts-manger)
+* [contracts-manager](#contracts-manager)
 * [deployment](#deployment)
 * embarkjs
 * [library-manager](#library-manager)
