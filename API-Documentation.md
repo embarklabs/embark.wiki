@@ -140,27 +140,64 @@ module type: stack component
 
 ##### requests
 
-name: `blockchain:node:register`
-arguments:
-  * clientName {string} - name of the client (e.g 'geth')
-  * startCb {function} - function that starts the node
+###### blockchain:node:register
+**name**: `blockchain:node:register`
+**description**: Registers a blockchain client
+**arguments**:
+  * `clientName {string}` - name of the client (e.g 'geth')
+  * `clientFunctions {object}` - object containing functions that interact with the blockchain node being registered. Object properties (all required):
+    - `isStartedFn {function}` - function that determines if the node is already started
+    - `launchFn {function}` - function that starts the blockchain
+    - `stopFn {function}` - function that stops the blockchain
+    - `provider {function}` - function that returns a provider for the blockchain. Defaults to a Web3 provider connecting to the endpoint specified in the blockchain config.
+  * `cb {function}` - callback function called after registration is completed.
 
-registers a client and the function that starts it
 
-name: `blockchain:node:start`
-arguments:
-  * blockchainConfig {object} - blockchain config (taken from dapp config/blockchain.js)
-  * doneCb {function} - function that is fired once the blockchain node has started
+###### blockchain:node:start
+**name**: `blockchain:node:start`
+**description**: Starts a blockchain name according to the config given. Will start one of the nodes previously registered with `blockchain:node:register`. If the registered `isStartedFn` returns `true`, the node is already running and not attempted to be started again. If `isStartedFn` returns `false`, `launchFn` is called.
+**arguments**:
+  * `blockchainConfig {object}` - blockchain config (taken from dapp config/blockchain.js)
+  * `cb {function}` - function that is fired once the blockchain node has started
 
-starts a blockchain name according to the config given. will start one of the nodes previously registered with `blockchain:node:register`
+###### blockchain:node:stop
+**name**: `blockchain:node:stop`
+**description**: Stops a blockchain node, by calling the registered `stopFn`. Will stop one of the nodes previously registered with `blockchain:node:register`.
+**arguments**:
+  * `clientName {string}` - name of the registered blockchain node
+  * `cb {function}` - function that is fired once the blockchain node has stopped
 
-**actions used**
+###### blockchain:node:provider
+**name**: `blockchain:node:provider`
+**description**: Gets a blockchain node's provider, by calling the registered `provider` function. Will get the provider of the nodes previously registered with `blockchain:node:register`. A **node provider** is a provider that allows a direct connection to the node, without going through Embark's proxy. It is not recommended to use this provider unless a **direct connection to the node is explicitly needed**. In most cases, `blockchain:client:provider` should be used instead.
+**arguments**:
+  * `clientName {string}` - name of the registered blockchain node
+  * `cb {function}` - callback function called with an error and value of the provider
 
-* `pipeline:generateAll:before` - to generate blockchain.json config artifact
+###### blockchain:client:register
+**name**: `blockchain:client:register`
+**description**: Registers a function that returns a **client** provider for the node. A client provider is to be used by modules that want to connect to Embark's proxy, which is recommended for all modules that do not need a direct connection to the node (which is all modules except the proxy in most cases).
+**arguments**:
+  * `clientName {string}` - name of the registered blockchain client provider
+  * `getProviderFunction {function}` - function that accepts a parameter `endpoint {string}` and returns a provider (ie a Web3 provider)
+  * `cb {function}` - callback function called after completion
 
-**events emited*
+###### blockchain:client:provider
+**name**: `blockchain:client:provider`
+**description**: Calls the client provider function registered using `blockchain:client:register`, and passes in the endpoint of the proxy. A **client provider** is to be used by modules that want to connect to Embark's proxy, which is recommended for all modules that **do not need a direct connection** to the node (which is all modules except the proxy in most cases).
+**arguments**:
+  * `clientName {string}` - name of the registered blockchain client provider
+  * `cb {function}` - callback function called with an error and the value of the provider
+
+
+#### Actions used
+
+* `pipeline:generateAll:before` - to generate `blockchain.json` config artifact
+
+#### Events emited
 
 * `blockchain:started` - emitted when blockchain node starts
+* `blockchain:stopped` - emitted when blockchain node stops
 
 ### blockchain-client
 
@@ -597,12 +634,12 @@ module type: stack component
 
 name: `pipeline:generateAll`
 arguments:
-  * cb {function} - function called once all the files have been generated by the pipeline
+  * `cb {function}` - function called once all the files have been generated by the pipeline
 description: Generates all files registered in the pipeline
 
 name: `pipeline:register`
 arguments:
-  * params {object} - Params used for generating a file with the pipeline. Interface for params:
+  * `params {object}` - Params used for generating a file with the pipeline. Interface for params:
   ```
   {
     path {string} - output directory,
@@ -611,7 +648,7 @@ arguments:
     content {string} - output file contents
   }
   ```
-  * doneCb {function} - function that is fired once the blockchain node has started
+  * `doneCb {function}` - function that is fired once the blockchain node has started
 description: Registers a file to be generated by the pipeline when `pipeline:generateAll` is called. If a path+file has already been registered before, it will override it.
 
 ##### actions run
